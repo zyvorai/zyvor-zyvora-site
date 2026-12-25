@@ -49,6 +49,9 @@ Every module, in plain words: **[Modules](docs/MODULES.md)**.
 
 ## Try it in about five minutes
 
+> [!WARNING]
+> **The install commands below do not work today.** This repository has no published release, so `get.sh`, `get.ps1` and the install bundle return HTTP 404 (checked 2026-12-25). For a copy, write to [sales@zyvor.dev](mailto:sales@zyvor.dev).
+
 One command, a hospital full of invented patients to look around, **no sign-up, nothing to buy, and nothing leaves your machine.**
 
 ```bash
