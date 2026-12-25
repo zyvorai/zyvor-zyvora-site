@@ -150,7 +150,7 @@ The same two container images run on **Docker Compose**, on **Kubernetes** with 
 - **Integrations.** FHIR R4 is read-only. Only FluxVM has been verified live; Netra and Nuvora are tested against stand-ins.
 - **Not built yet:** automated backups, critical-result paging, transmission of prescriptions, a payment gateway, patient self-booking, full translation of the interface (a first draft of Arabic and Hindi is in the next release), a released native mobile app.
 
-The whole list, with the reasoning: **[Intended use and limits](docs/INTENDED-USE.md)**. List price: INR 350 per bed per month incl. 18% GST in India, about US$4 excl. tax elsewhere (VAT, GST or sales tax added where applicable); custom pricing: sales@zyvor.dev. Buy / get a quote: [zyvor.dev/buy](https://zyvor.dev/buy). Orders of USD 5,000 or more and quotes are invoiced in USD through Skydo. There are no customer stories yet; the website says so.
+The whole list, with the reasoning: **[Intended use and limits](docs/INTENDED-USE.md)**. There are no customer stories yet; the website says so.
 
 ---
 
@@ -192,8 +192,12 @@ The whole list, with the reasoning: **[Intended use and limits](docs/INTENDED-US
 
 </div>
 
-## License
+## Licence
 
-Source-available under the [Zyvor Production Licence v2.0](LICENSE) (SPDX `LicenseRef-Zyvor-Production-2.0`). Copyright © 2026 Zyvor AI Labs Private Limited.
+**Free** on up to 3 nodes for your own use, production included.\
+**Free to evaluate** for 60 days on any number of nodes (not for production).\
+**Anything else** needs a paid order: [pricing](https://zyvor.dev/pricing) · sales@zyvor.dev
 
-**Free, with no order** ([Zyvora Site Free Use Addendum](FREE-USE-ADDENDUM.md)): evaluate on any number of nodes for 60 days (no production use), or run up to 3 nodes, production included. Other use needs a paid Order.
+Source-available under the [Zyvor Production Licence v2.0](LICENSE) with the
+[Free Use Addendum](FREE-USE-ADDENDUM.md). Those files are the terms; this is a summary.
+Earlier releases keep the licence they shipped with.
