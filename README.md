@@ -1,9 +1,6 @@
 <div align="center">
 
-<picture>
-  <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.svg">
-  <img src="assets/banner-light.svg" alt="ZYVORA: the calm way to run a hospital" width="100%">
-</picture>
+<img src="docs/assets/hero.svg" width="100%" alt="ZYVORA: the calm way to run a hospital">
 
 <p>
   <img alt="Status: pilot-ready" src="https://img.shields.io/badge/status-pilot--ready-0071e3?style=flat-square">
