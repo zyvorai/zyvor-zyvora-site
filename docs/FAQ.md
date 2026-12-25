@@ -84,7 +84,7 @@ Nothing in ZYVORA sends records to a national system, regulator, payer or tax au
 ## Versions
 
 ### What is in the latest release, and what is not?
-The latest release is **0.5.2**. 54 more modules are built and tested but not yet released; they are listed one by one in [Next release](NEXT-RELEASE.md), and each carries a "next release" label in [Modules](MODULES.md).
+The last version was **0.5.2**; its download is not published at present. 54 more modules are built and tested but not yet released; they are listed one by one in [Next release](NEXT-RELEASE.md), and each carries a "next release" label in [Modules](MODULES.md).
 
 ### How do I know my download is genuine?
 The installer checks a SHA-256 fingerprint against the release's `SHA256SUMS` and refuses to run on a mismatch. You can check by hand too: [Verify your download](RELEASES.md#verify-your-download).

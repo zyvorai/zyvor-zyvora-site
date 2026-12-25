@@ -15,6 +15,9 @@
 
 ## 1. Install the demo
 
+> [!WARNING]
+> **The install commands below do not work at present.** No release is published, so `get.sh`, `get.ps1` and the install bundle return HTTP 404. For a copy, write to [sales@zyvor.dev](mailto:sales@zyvor.dev).
+
 **Mac or Linux.** Open a terminal (on a Mac: Spotlight, then type "Terminal"), paste this and press Return:
 
 ```bash

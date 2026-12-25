@@ -4,6 +4,9 @@
 
 The files are on the [GitHub Releases page](https://github.com/zyvorai/zyvor-zyvora-site/releases). There is **no application source** in this repository, so GitHub's automatic "Source code" archives only contain the website.
 
+> [!WARNING]
+> **No release is published at present**, so there is nothing to download and the commands on this page do not work. The entries below are history. For a copy, write to [sales@zyvor.dev](mailto:sales@zyvor.dev).
+
 ## What is in a release
 
 | File | What it is |
