@@ -188,7 +188,7 @@ The whole list, with the reasoning: **[Intended use and limits](docs/INTENDED-US
 
 <div align="center">
 
-<sub>ZYVORA is built by [Zyvor AI Labs](https://zyvor.dev). The website files in this repository are generated from the product repository and are not edited by hand here. © 2026 Zyvor AI Labs. All rights reserved; ZYVORA is proprietary software and no application source is published. Synthetic data only · Not a certified medical product.</sub>
+<sub>ZYVORA is built by [Zyvor AI Labs](https://zyvor.dev). The website files in this repository are generated from the product repository and are not edited by hand here. © 2027 Zyvor AI Labs. All rights reserved; ZYVORA is proprietary software and no application source is published. Synthetic data only · Not a certified medical product.</sub>
 
 </div>
 
